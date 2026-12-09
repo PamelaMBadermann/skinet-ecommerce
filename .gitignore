@@ -62,3 +62,6 @@ Thumbs.db
 *.sln.iml
 
 **/ssl/
+
+# Configurações locais
+/backend/API/appsettings.Development.json
