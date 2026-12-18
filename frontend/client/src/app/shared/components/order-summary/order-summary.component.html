@@ -5,21 +5,29 @@
             <div class="space-y-2">
                 <dl class="flex items-center justify-between gap-4">
                     <dt class="font-medium text-gray-500">Subtotal</dt>
-                    <dd class="font-medium text-gray-900">R$200</dd>
+                    <dd class="font-medium text-gray-900">
+                        {{cartService.totals()?.subtotal | currency}}
+                    </dd>
                 </dl>
                 <dl class="flex items-center justify-between gap-4">
                     <dt class="font-medium text-gray-500">Desconto</dt>
-                    <dd class="font-medium text-green-500">- R$10</dd>
+                    <dd class="font-medium text-green-500">
+                        -{{cartService.totals()?.discount | currency}}
+                    </dd>
                 </dl>
                 <dl class="flex items-center justify-between gap-4">
                     <dt class="font-medium text-gray-500">Taxa de entrega</dt>
-                    <dd class="font-medium text-gray-900">R$20</dd>
+                    <dd class="font-medium text-gray-900">
+                        {{cartService.totals()?.shipping | currency}}
+                    </dd>
                 </dl>
             </div>
 
             <dl class="flex items-center justify-between gap-4 border-t border-gray-200 pt-2">
                 <dt class="font-medium text-gray-500">Total</dt>
-                <dd class="font-medium text-gray-900">R$210</dd>
+                <dd class="font-medium text-gray-900">
+                    {{cartService.totals()?.total | currency}}
+                </dd>
             </dl>
         </div>
         <div class="flex flex-col gap-2">
