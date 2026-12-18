@@ -1,0 +1,42 @@
+<div class="mx-auto max-w-4xl flex-1 shrink-y-6 w-full">
+    <div class="space-y-4 rounded-lg border border-gray-200 p-4 bg-white shadow-sm">
+        <p class="text-lg font-semibold">Resumo do pedido</p>
+        <div class="space-y-4">
+            <div class="space-y-2">
+                <dl class="flex items-center justify-between gap-4">
+                    <dt class="font-medium text-gray-500">Subtotal</dt>
+                    <dd class="font-medium text-gray-900">R$200</dd>
+                </dl>
+                <dl class="flex items-center justify-between gap-4">
+                    <dt class="font-medium text-gray-500">Desconto</dt>
+                    <dd class="font-medium text-green-500">- R$10</dd>
+                </dl>
+                <dl class="flex items-center justify-between gap-4">
+                    <dt class="font-medium text-gray-500">Taxa de entrega</dt>
+                    <dd class="font-medium text-gray-900">R$20</dd>
+                </dl>
+            </div>
+
+            <dl class="flex items-center justify-between gap-4 border-t border-gray-200 pt-2">
+                <dt class="font-medium text-gray-500">Total</dt>
+                <dd class="font-medium text-gray-900">R$210</dd>
+            </dl>
+        </div>
+        <div class="flex flex-col gap-2">
+            <button routerLink="/checkout" mat-flat-button>Finalizar compra</button>
+            <button routerLink="/shop" mat-button>Continuar comprando</button>
+        </div>
+    </div>
+    <div class="space-y-4 rounded-lg border border-gray-200 p-2 mt-2 bg-white shadow-sm">
+        <form class="space-y-2 flex flex-col p-2">
+            <label class="mb-2 block text-sm font-medium">
+                Você tem um código de voucher?
+            </label>
+            <mat-form-field appearance="outline">
+                <mat-label> Código do voucher</mat-label>
+                <input type="text" matInput>
+            </mat-form-field>
+            <button mat-flat-button>Aplicar voucher</button>
+        </form>
+    </div>
+</div>
