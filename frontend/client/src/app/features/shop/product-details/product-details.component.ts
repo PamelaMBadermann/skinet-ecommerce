@@ -5,7 +5,7 @@ import { Product } from '../../../shared/models/product';
 import { CurrencyPipe } from '@angular/common';
 import { MatButton } from '@angular/material/button';
 import { MatIcon } from '@angular/material/icon';
-import { MatActionList, MatDivider } from '@angular/material/list';
+import { MatDivider } from '@angular/material/list';
 import { MatFormField, MatLabel } from '@angular/material/select';
 import { MatInput } from '@angular/material/input';
 
@@ -15,7 +15,6 @@ import { MatInput } from '@angular/material/input';
     CurrencyPipe,
     MatButton,
     MatIcon,
-    MatActionList,
     MatFormField,
     MatInput,
     MatLabel,
