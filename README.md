@@ -12,7 +12,7 @@
 
 O Skinet é um projeto de estudos de um e-commerce Full Stack, desenvolvido com **C#, .NET 9, Angular 21, SQL Server e Redis**.
 
-Estou desenvolvendo esse projeto para aprofundar meus conhecimentos em .NET e Angular, praticar a integração entre frontend e backend.
+Estou desenvolvendo esse projeto para aprofundar meus conhecimentos em .NET e Angular, e aproveitar para praticar a integração entre frontend e backend.
 
 A proposta é construir uma aplicação modular, escalável e adaptável a diferentes segmentos de e-commerce, buscando aplicar as melhores práticas de desenvolvimento.
 
