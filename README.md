@@ -10,11 +10,13 @@
 
 🚧 **Projeto em desenvolvimento**
 
-O Skinet é um projeto de estudos de um e-commerce de maquiagem Full Stack, desenvolvido com **C#, .NET 9, Angular 21, SQL Server e Redis**.
+O Skinet é um projeto de estudos de um e-commerce Full Stack, desenvolvido com **C#, .NET 9, Angular 21, SQL Server e Redis**.
 
-A ideia é construir um e-commerce completo enquanto aprofundo meus conhecimentos em desenvolvimento de APIs REST, padrões de projeto, gerenciamento de estado e integração entre frontend e backend.
+Estou desenvolvendo esse projeto para aprofundar meus conhecimentos em .NET e Angular, praticar a integração entre frontend e backend.
 
-O projeto possui uma identidade visual própria e interface em português. Seu desenvolvimento acontece aos poucos, conforme avanço nos estudos e coloco novos conceitos em prática.
+A proposta é construir uma aplicação modular, escalável e adaptável a diferentes segmentos de e-commerce, buscando aplicar as melhores práticas de desenvolvimento.
+
+O projeto possui interface em português, com foco na simplicidade, usabilidade e experiência do usuário. Estou desenvolvendo aos poucos conforme avanço nos estudos, colocando novos conceitos em prática.
 
 ---
 
@@ -58,49 +60,26 @@ O projeto possui uma identidade visual própria e interface em português. Seu d
 
 ### Catálogo de produtos
 
-- CRUD de produtos através da API REST.
-- Listagem e consulta de produtos por ID.
-- Filtros por marcas e tipos.
-- Ordenação por nome e preço.
-- Busca e paginação de produtos.
+- Cadastro, consulta, atualização e exclusão de produtos pela API.
+- Listagem de produtos com filtros, ordenação, busca e paginação.
 - Página de detalhes dos produtos.
 
 ### Carrinho de compras
 
 - Adição e remoção de produtos.
-- Atualização de quantidades no carrinho e na página de detalhes do produto.
-- Gerenciamento de estado utilizando Angular Signals.
-- Atualização reativa do contador de itens no header.
-- Cálculo dos totais e resumo do pedido.
-- Persistência e recuperação do carrinho ao iniciar a aplicação.
-- Armazenamento no Redis com expiração automática (TTL de 30 dias).
+- Atualização de quantidades.
+- Gerenciamento de estado com Angular Signals.
+- Contador de itens atualizado automaticamente.
+- Resumo do pedido e cálculo dos valores.
+- Armazenamento e recuperação do carrinho utilizando Redis.
 
-### Recursos gerais
+### Outros recursos
 
-- Persistência de produtos com SQL Server e Entity Framework Core.
-- Migrations e inserção de dados iniciais (seed).
-- Tratamento de erros da API com middleware e HTTP Interceptors.
-- Notificações utilizando Snackbar.
+- Tratamento de erros e notificações.
 - Páginas personalizadas de erro.
-- Indicadores de carregamento durante as requisições.
-- Gerenciamento de credenciais através de variáveis de ambiente.
-- Configuração do SQL Server e Redis com Docker Compose.
-
----
-
-## 🚧 Próximos passos
-
-- [x] Desenvolvimento da API de produtos.
-- [x] Desenvolvimento do catálogo de produtos.
-- [x] Integração entre frontend e backend.
-- [x] Implementação do carrinho de compras com Redis.
-- [x] Gerenciamento de estado com Angular Signals.
-- [ ] Autenticação e autorização de usuários.
-- [ ] Cadastro e login.
-- [ ] Finalização do checkout.
-- [ ] Integração com serviço de pagamentos.
-- [ ] Gerenciamento de pedidos.
-- [ ] Melhorias na responsividade e experiência do usuário.
+- Indicadores de carregamento.
+- Configuração do ambiente com Docker Compose.
+- Uso de variáveis de ambiente para proteger credenciais.
 
 ---
 
@@ -167,10 +146,6 @@ MSSQL_SA_PASSWORD=SUA_SENHA_SEGURA
 SQL_VOLUME_NAME=skinet-sql-data-new
 ```
 
-A senha deve atender aos requisitos de segurança do SQL Server.
-
-O arquivo `.env` não deve ser versionado.
-
 ### 3. Inicie o SQL Server e o Redis
 
 Certifique-se de que o Docker Desktop esteja em execução.
@@ -211,12 +186,6 @@ dotnet run
 
 As migrations e os dados iniciais são aplicados automaticamente ao iniciar a API.
 
-Caso seja necessário instalar o Entity Framework Core CLI:
-
-```bash
-dotnet tool install --global dotnet-ef --version "9.*"
-```
-
 A API estará disponível em:
 
 https://localhost:5001/api
@@ -238,8 +207,6 @@ mkcert -install
 mkcert -key-file ssl/localhost-key.pem -cert-file ssl/localhost.pem localhost
 ```
 
-Os certificados são locais e não devem ser versionados.
-
 Inicie a aplicação:
 
 ```bash
@@ -250,17 +217,11 @@ Acesse:
 
 https://localhost:4200
 
-### 6. Encerre os containers
-
-Na raiz do projeto:
-
-```bash
-docker compose down
-```
-
-Os dados armazenados nos volumes serão preservados.
-
 ---
+
+Pronto, por enquanto é isso! 💜
+
+O Skinet continua em desenvolvimento, sigo compartilhando as atualizações do projeto e meus aprendizados no LinkedIn. Acompanha por lá!
 
 ## 📬 Contato
 
